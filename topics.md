@@ -2642,6 +2642,7 @@
 
 ## others 
 
+- [wilderko/perfect-offline-translator](https://github.com/wilderko/perfect-offline-translator) - 100% offline context-aware AI translator for Android & Linux (55 languages, .odt/.docx, on-device GGUF & Ollama)
 - [haunt-roll-fail/haunt-roll-fail](https://github.com/haunt-roll-fail/haunt-roll-fail) - 
 - [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) - A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings
 - [deepseek-ai/DeepInfer](https://github.com/deepseek-ai/DeepInfer) - DeepInfer: High-performance, large-scale inference framework for DeepSeek models
